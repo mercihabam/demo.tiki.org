@@ -20,7 +20,7 @@
   </head>
 
   <body>
-    <div class="bg-blue-700 w-full p-4 text-white">
+    <div class="bg-blue-900 w-full p-4 text-white">
       <div class="container mx-auto flex justify-between items-center">
         <a href="#" class="flex gap-2 items-center text-base sm:text-2xl transition-all hover:text-white">
           <img src="/dist/tiki-icon.svg" class="filter invert w-10" alt="">
@@ -116,11 +116,13 @@
           <p>Non-LTS versions may change faster and can differ from production expectations.</p>
         </div>
 
-        <div class="flex flex-wrap gap-2">
-          <div class="bg-blue-100 border-l-0 flex gap-4 flex-col items-center justify-center p-14 w-full sm:w-[49%]">
-            <div class="text-4xl font-bold text-gray-600 text-center">Nothing at the moment</div>
-            <div class="text-gray-500">Please check again later</div>
+        <div class="bg-blue-100 border-t-0 flex gap-4 flex-col items-center justify-center p-14 w-full sm:w-[49%]">
+          <div class="relative">
+            <span class="text-6xl font-bold">31.x</span>
+            <div class="absolute bg-yellow-500 px-4 py-2 font-bold text-white top-0 -right-32 text-xs">Preview available</div>
           </div>
+          <a href="https://doc.tiki.org/Tiki31" target="_blank" class="text-blue-500">See release plan and changelog</a>
+          <a href="https://31x.demo.tiki.org/" class="text-white bg-primary block p-2 uppercase font-semibold">Try now</a>
         </div>
 
         <div>
